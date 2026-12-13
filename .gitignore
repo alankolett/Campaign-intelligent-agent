@@ -1,0 +1,11 @@
+dataset/
+*.gguf
+*.zip
+*.csv
+*.jsonl
+log.txt
+.venv/
+__pycache__/
+.env
+code/sandbox/
+code/evaluation/*.md
